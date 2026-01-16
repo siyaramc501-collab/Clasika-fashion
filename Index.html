@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clasika Fashion</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+     .f1{
+            height: 30vd;
+            width: 100vd;
+            background-color:white;
+            display: flex; 
+            justify-content: center;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+        }
+        .f2{
+            height: 30vd;
+            width: 100vd;
+            background-color: brown;
+        }
+
+    body {
+      background-color: #fffaf7;
+      color: #333;
+    }
+
+    
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #f7c1c1;
+      padding: 15px 60px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+    .header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-bar {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  outline: none;
+  width: 180px;
+}
+
+.login-btn,
+.logout-btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 20px;
+  background-color: #800000;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.login-btn:hover,
+.logout-btn:hover {
+  background-color: #ff4081;
+}
+
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      
+    }
+
+    .logo img {
+      height: 50px;
+      width: 50px;
+      border-radius: 50%;
+    }
+
+    .logo h1 {
+      font-size: 28px;
+      color: #800000;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+
+    nav ul li {
+      font-size: 18px;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li:hover {
+      color: #ff4081;
+    }
+
+    .cart {
+      font-size: 24px;
+      cursor: pointer;
+    }
+       
+    /* Slider */
+    .slider {
+      width: 100%;
+      height: 400px;
+      overflow: hidden;
+      margin-top: 10px;
+      
+    }
+
+    .slides {
+      display: flex;
+      width: 100%;
+      animation: slide 15s infinite;
+    }
+
+    .slides img {
+      width: 400px;
+      height: 400px;
+      object-fit: cover;
+    }
+
+    @keyframes slide {
+      0% {margin-left: 0;}
+      20% {margin-left: 0;}
+      25% {margin-left: -100%;}
+      45% {margin-left: -100%;}
+      50% {margin-left: -200%;}
+      70% {margin-left: -200%;}
+      75% {margin-left: -300%;}
+      95% {margin-left: -300%;}
+      100% {margin-left: -400%;}
+    }
+    .products {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .product {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      width: 250px;
+      padding: 10px;
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .product h3 {
+      margin: 10px 0 5px;
+      color: #b82e8a;
+    }
+    .h1{
+       height: 15vh;
+    width: 100vd;
+    background-color:deeppink;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+    }
+    .p{
+      font-style: italic ;
+      top: 60vd;
+    }
+    .docs{
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .doc{
+       background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      width: 250px;
+      padding: 10px;
+    }
+    .doc img{
+       width: 100%;
+      border-radius: 10px;
+    }
+    .doc h3{
+      margin: 10px 0 5px;
+      color: #b82e8a;
+    }
+   .h2{
+    height: 15vh;
+    width: 100vd;
+    background-color:deeppink;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+
+   }
+   .src{
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .sr {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      width: 250px;
+      padding: 10px;
+    }
+
+    .sr img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .sr h3 {
+      margin: 10px 0 5px;
+      color: #b82e8a;
+    }
+    .k1{
+      height: 15vh;
+      width: 100%;
+      background-color: #fffaf7;
+      display: flex;
+      justify-content: center;
+    }
+    .k2{
+      height: 15vd;
+      width: 15vd;
+    }
+    .g1{
+      background-color: #b82e8a;
+    }
+    .se{
+      display: flex;
+      justify-content:space-between;
+      align-items: center;
+
+    }
+    
+    .s2{
+       display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      height: 25vh;
+      width: 100%;
+    }
+    .auth-box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 25px;
+  width: 300px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  border-radius: 10px;
+  display: none;
+  z-index: 999;
+}
+
+.auth-box h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.auth-box input {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 8px;
+  background: #800000;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.auth-box span {
+  color: blue;
+  cursor: pointer;
+}
+.add-cart, .buy-now {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.add-cart {
+  background: #333;
+  color: white;
+}
+
+.buy-now {
+  background: #25D366;
+  color: white;
+}
+
+.add-cart:hover { background:#555; }
+.buy-now:hover { background:#1ebe5d; }
+
+  .whatsapp-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  font-size: 28px;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  z-index: 9999;
+}
+  
+
+  </style>
+</head>
+<body>
+  <div class="f1">
+    Weeding sale upto 60% off
+  </div>
+  <div class="f2">
+    <marquee behavior="0" direction="center"> COD AVAILABLE| WORLDWIDE SHIPPING| FREE DELIVERY APPLY COUPON CLASIKA AND AVAIL EXCLUSIVE DISCOUNT ON PREPAID ORDERS</marquee> 
+
+  </div>  
+
+
+  
+  <header>
+  <div class="logo">
+    <img src="https://dcassetcdn.com/design_img/3645599/177176/177176_20556168_3645599_2bcc6e65_image.jpg">
+    <h1>Clasika Fashion</h1>
+  </div>
+
+  <div class="header-actions">
+    <input type="text" placeholder="Search products..." class="search-bar">
+    <button class="login-btn">Login</button>
+    <button class="logout-btn">Logout</button>
+  </div>
+
+  <nav>
+    <ul>
+      <li>Home</li>
+      <li>Kurties</li>
+      <li>Work</li>
+      <li class="cart">🛒</li>
+    </ul>
+  </nav>
+</header>
+
+
+  <!-- Slider -->
+  <div class="slider">
+    <div class="slides">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_1c9438c6-5bdb-4e1a-b253-496b90c7297d_360x.jpg?v=1762258485" alt="Kurti 1" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_1f513fab-3dd3-4188-bc17-237c9cef595c_360x.jpg?v=1762258444" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_2c7939b2-385d-4962-ae49-4528f3d3a844_360x.jpg?v=1762258525" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_4f6f9c3c-4087-4a84-9526-551000b048c1_360x.jpg?v=1762258443" alt="Kurti 4" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_4f82314f-c3c9-43c5-88cf-f72efa475255_360x.jpg?v=1761060110" alt="Kurti 5" height="300px">
+       <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_5cc25472-76c2-459a-afd3-5ca8627adf70_360x.jpg?v=1762258485" alt="Kurti 1" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_5cfc91ca-3725-4c15-adc7-19b84306cd63_360x.jpg?v=1762258507" alt="Kurti 2" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_6ef3c198-cc9b-4576-baad-437c69f08c90_360x.jpg?v=1750769114" alt="Kurti 3" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_8e539039-a757-4ee4-900a-6324ebe8a984_360x.jpg?v=1758803851" alt="Kurti 4" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_9da63d0e-3ac4-49d9-befc-5cf683c39a44_360x.jpg?v=1758803833" height="300px">
+       <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_96f635a5-5a95-4a8b-b950-ba8966fb7941_360x.jpg?v=1762258510" alt="Kurti 1" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_98b867a6-bb67-417d-a68a-78b446db58b9_360x.jpg?v=1758803779" alt="Kurti 2" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_132dc69e-c63e-4bac-b574-c22232ebd2e6.jpg?v=1758864009" alt="Kurti 3" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_7258e590-b662-4a57-a602-f8ca515ef7ef.jpg?v=1758870078" alt="Kurti 4" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_9159c73d-298d-4dac-bdfb-e4bad1f9f9c5_360x.jpg?v=1758803758" alt="Kurti 5" height="300px">
+       <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_a0a16d18-0f49-4d30-9915-46c3ee395531_360x.jpg?v=1762258486" alt="Kurti 1" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_a1af71eb-dc61-4eca-8a80-238607d0b5dd_360x.jpg?v=1758803866" alt="Kurti 2" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_aecef5f9-5d8d-41b2-9fc9-77d030da4327_360x.jpg?v=1762258464" alt="Kurti 3" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_b013e716-4e2e-4a0a-8725-a8d96cebe700_360x.jpg?v=1762258444" alt="Kurti 4" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_c891f822-1d3b-4930-a901-0aea5fbfbdc9_360x.jpg?v=1762258445" alt="Kurti 5" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_d0742484-1fec-43ee-8c1e-33f5fad89f8b_360x.jpg?v=1762258466" alt="Kurti 1" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_da7d2daf-9ab4-4833-8634-d7858bec2a15_360x.jpg?v=1762258507" alt="Kurti 2" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_e7ff7ec1-31c7-4fac-8172-e3cecc43aa63_360x.jpg?v=1762258485" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_ef82ef43-5663-4baa-ad13-39d7ad6c72e8_360x.jpg?v=1762258465" height="300px">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_ffb323f2-8895-47ec-bf75-b3badbc18d4a_360x.jpg?v=1762258507" alt="Kurti 5" height="300px">
+    </div>
+
+  </div>
+  <br>
+  <div class="h1">
+    <h1>NEW ARRIVALS</h1>
+  <div class="p">
+     
+  </div>
+  </div>
+  <BR>
+  <div class="f3">
+    <div class="products">
+      <div class="product">
+        <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/1_445a2d1b-346f-4a86-a95c-c4b51689428f_360x.jpg?v=1762258464" alt="Kurti 1">
+        <h3>Elegant Pink Kurti</h3>
+        <p>₹1,299</p>
+      </div>
+      <div class="product">
+        <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/2_2ffebc28-f85c-4e9a-814c-4b70d8a75e24.jpg?v=1758803742" alt="Kurti 2">
+        <h3>Floral Cotton Kurti</h3>
+        <p>₹999</p>
+      </div>
+      <div class="product">
+        <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/2_8d41bdfd-d6bb-477c-bf4b-d8f65dedc10b.jpg?v=1761029520" alt="Kurti 3">
+        <h3>Chikankari silk Kurti</h3>
+        <p>₹1,499</p>
+      </div>]
+      <div class="product">
+        <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/2_3a6f7ce3-e21c-4859-8dd7-0a1151015ec6.jpg?v=1762258445" alt="Kurti 2">
+        <h3>MAROON FIOWER Kurti</h3>
+        <p>₹999</p>
+      </div>
+      <div class="product">
+        <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/2_8d3871b3-ee91-4c6c-a6a3-cb5fe99ea05e.jpg?v=1762258485" alt="Kurti 2">
+        <h3>yellow kurti</h3>
+        <p>₹999</p>
+         
+        
+      </div>
+    </div>
+  </div>
+  <div class="docs">
+    <div class="doc">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/2_56bf2abe-6c6e-4634-b37e-aade1b8d8da7.jpg?v=1758803758" alt="">
+      <h3>handicraft suits</h3>
+      <p>4999</p>
+    </div>
+    <div class="doc">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/2_232aaea5-8fec-45dc-897c-73bc436c4130_360x.jpg?v=1758864009" alt="">
+      <h3> light green suits</h3>
+      <p>4999</p>
+    </div>
+    <div class="doc">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/2_63551fdd-7974-427a-9af7-bdfe7ac34644.jpg?v=1762258465" alt="">
+      <h3>white hand work suits</h3>
+      <p>4999</p>
+    </div>
+    <div class="doc">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/2_6488730c-3a33-46b7-9a02-9192322e8e78.jpg?v=1762258485" alt="">
+      <h3>green trendy suits</h3>
+      <p>4999</p>
+    </div>
+    <div class="doc">
+      <img src="https://cdn.shopify.com/s/files/1/2542/7564/files/2_77664343-55c3-4082-ad79-1fdbe9b86af2.jpg?v=1762258510" alt="">
+      <h3>light teal suits</h3>
+      <p>4999</p>
+    </div>
+  </div>
+  <br>
+  <div class="h2">
+    <h1>SALE</h1>
+  </div>
+  <br>
+  <div class="h3">
+    <img src="" alt="">
+  </div>
+  <div class="src">
+    <div class="sr">
+      <img src="https://www.aachho.com/cdn/shop/products/2_108317f0-909d-4b52-aaf0-a920eedea1f3_medium.png?v=1684506926" alt="">
+      <h3>brown handicraft suits</h3>
+      <p>6999</p>
+    </div>
+     <div class="sr">
+      <img src="https://www.aachho.com/cdn/shop/products/4_df6deee0-36e1-472b-acd5-b2a87252fcc0_medium.png?v=1762591832" alt="">
+      <h3>pink handicraft suits</h3>
+      <p>6099</p>
+    </div>
+     <div class="sr">
+      <img src="https://www.aachho.com/cdn/shop/products/14_d1dc6190-bafc-4ef5-b032-254782583c94_medium.jpg?v=1684510735" alt="">
+      <h3>mahendi handicraft suits</h3>
+      <p>5999</p>
+    </div>
+     <div class="sr">
+      <img src="https://www.aachho.com/cdn/shop/products/15_33f25d44-1c1b-4ca4-9b13-6099464cd9f1_medium.png?v=1684506560" alt="">
+      <h3>black handicraft suits</h3>
+      <p>6299</p>
+    </div>
+     <div class="sr">
+      <img src="https://www.aachho.com/cdn/shop/products/25_4f872d70-0ac2-4330-ae99-11109db6809d_medium.png?v=1684510070" alt="">
+      <h3>pink ful handicraft suits</h3>
+      <p>6999</p>
+    </div>
+  </div>
+  <div class="se">
+  
+      <div class="s2">
+        <h5>Discover</h5>
+        <p>About Us</p>
+        <p>Stores</p>
+       <p> Careers</p>
+       </div>
+       <div class="s2">
+        <h5>TOP CATEGORIES</h5>
+        <P>Salwar Suit Sets</P>
+        <P>Women Kurta Sets</P>
+        <P>Women Kurta Sets</P>
+
+       </div>
+      </div>
+  <div class="footers">
+    <div class="footer">
+      <img src="https://www.aachho.com/cdn/shop/files/Final_Footer_small_ca20b2eb-256b-44fc-855f-f6ccf5eb0293.jpg" alt="">
+<a href="https://cdn.shopify.com/s/files/1/2542/7564/files/instagram-reels-icon.svg" target="_blank"></a>
+    </div>
+    <div class="k1">© 2026 clasika Jaipur Pvt. Ltd. All Rights Reserved.   </div>
+      <div class="k2">
+        <a href="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1200px-Instagram_logo_2022.svg.png" target="_blank" ></a>
+      </div>
+      <script>
+  // ===== LOGIN / LOGOUT SYSTEM (Demo) =====
+  const loginBtn = document.querySelector(".login-btn");
+  const logoutBtn = document.querySelector(".logout-btn");
+
+  logoutBtn.style.display = "none";
+
+  loginBtn.addEventListener("click", () => {
+    alert("Login Successful ✅");
+    loginBtn.style.display = "none";
+    logoutBtn.style.display = "inline-block";
+  });
+
+  logoutBtn.addEventListener("click", () => {
+    alert("Logged Out Successfully ❌");
+    logoutBtn.style.display = "none";
+    loginBtn.style.display = "inline-block";
+  });
+
+  // ===== SEARCH FUNCTION =====
+  const searchInput = document.querySelector(".search-bar");
+  const products = document.querySelectorAll(".product, .doc, .sr");
+
+  searchInput.addEventListener("keyup", function () {
+    let value = this.value.toLowerCase();
+
+    products.forEach(product => {
+      let text = product.innerText.toLowerCase();
+      product.style.display = text.includes(value) ? "block" : "none";
+    });
+  });
+
+  // ===== CART BUTTON =====
+  document.querySelector(".cart").addEventListener("click", () => {
+    alert("🛒 Cart feature coming soon!");
+  });
+
+  // ===== NAVIGATION MENU =====
+  document.querySelectorAll("nav ul li").forEach(item => {
+    item.addEventListener("click", () => {
+      alert(item.innerText + " page coming soon 🚀");
+    });
+  });
+
+  // ===== PRODUCT CLICK =====
+  document.querySelectorAll(".product img, .doc img, .sr img").forEach(img => {
+    img.addEventListener("click", () => {
+      alert("Product Details Page coming soon 🛍️");
+    });
+  });
+</script>
+<!-- LOGIN / SIGNUP MODAL -->
+<div id="authBox" class="auth-box">
+  <h3 id="authTitle">Create Account</h3>
+
+  <input type="text" id="username" placeholder="Enter Name">
+  <input type="email" id="email" placeholder="Enter Email">
+  <input type="tel" id="mobile" placeholder="Enter Mobile Number">
+  <input type="password" id="password" placeholder="Enter Password">
+
+  <button id="signupBtn">Sign Up</button>
+  <button id="loginSubmitBtn" style="display:none;">Login</button>
+
+  <p id="switchAuth">Already have an account? <span>Login</span></p>
+</div>
+<script>
+  const loginBtn = document.querySelector(".login-btn");
+  const logoutBtn = document.querySelector(".logout-btn");
+  const authBox = document.getElementById("authBox");
+
+  const signupBtn = document.getElementById("signupBtn");
+  const loginSubmitBtn = document.getElementById("loginSubmitBtn");
+  const switchAuth = document.getElementById("switchAuth");
+  const authTitle = document.getElementById("authTitle");
+
+  logoutBtn.style.display = "none";
+
+  // OPEN LOGIN BOX
+  loginBtn.addEventListener("click", () => {
+    authBox.style.display = "block";
+  });
+
+  // SWITCH LOGIN / SIGNUP
+  switchAuth.addEventListener("click", () => {
+    if (signupBtn.style.display !== "none") {
+      signupBtn.style.display = "none";
+      loginSubmitBtn.style.display = "block";
+      authTitle.innerText = "Login";
+      switchAuth.innerHTML = "Create new account? <span>Sign Up</span>";
+    } else {
+      signupBtn.style.display = "block";
+      loginSubmitBtn.style.display = "none";
+      authTitle.innerText = "Create Account";
+      switchAuth.innerHTML = "Already have an account? <span>Login</span>";
+    }
+  });
+
+  // SIGN UP
+  signupBtn.addEventListener("click", () => {
+    const user = {
+      name: username.value,
+      email: email.value,
+      mobile: mobile.value,
+      password: password.value
+    };
+
+    if (!user.email || !user.mobile || !user.password) {
+      alert("Please fill all details");
+      return;
+    }
+
+    localStorage.setItem("clasikaUser", JSON.stringify(user));
+    alert("Account Created Successfully ✅");
+    authBox.style.display = "none";
+  });
+
+  // LOGIN
+  loginSubmitBtn.addEventListener("click", () => {
+    const savedUser = JSON.parse(localStorage.getItem("clasikaUser"));
+
+    if (!savedUser) {
+      alert("No account found. Please Sign Up");
+      return;
+    }
+
+    if (
+      (email.value === savedUser.email || mobile.value === savedUser.mobile) &&
+      password.value === savedUser.password
+    ) {
+      alert("Login Successful 🎉");
+      authBox.style.display = "none";
+      loginBtn.style.display = "none";
+      logoutBtn.style.display = "inline-block";
+    } else {
+      alert("Invalid Credentials ❌");
+    }
+  });
+
+  // LOGOUT
+  logoutBtn.addEventListener("click", () => {
+    alert("Logged Out");
+    loginBtn.style.display = "inline-block";
+    logoutBtn.style.display = "none";
+  });
+
+  // SEARCH
+  document.querySelector(".search-bar").addEventListener("keyup", function () {
+    let value = this.value.toLowerCase();
+    document.querySelectorAll(".product, .doc, .sr").forEach(item => {
+      item.style.display = item.innerText.toLowerCase().includes(value)
+        ? "block"
+        : "none";
+    });
+  });
+</script>
+<button class="add-cart">Add to Cart</button>
+<button class="buy-now">Buy Now</button>
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+// ADD TO CART
+document.querySelectorAll(".add-cart").forEach(btn => {
+  btn.addEventListener("click", () => {
+    let card = btn.parentElement;
+    let name = card.querySelector("h3").innerText;
+    let price = card.querySelector("p").innerText;
+
+    cart.push({ name, price });
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    alert("✅ Added to Cart");
+  });
+});
+
+// BUY NOW → WhatsApp
+document.querySelectorAll(".buy-now").forEach(btn => {
+  btn.addEventListener("click", () => {
+    let card = btn.parentElement;
+    let name = card.querySelector("h3").innerText;
+    let price = card.querySelector("p").innerText;
+
+    let msg = `Hello Clasika Fashion 👋%0A
+I want to buy:%0A
+Product: ${name}%0A
+Price: ${price}`;
+
+    window.open(`https://wa.me/7878494231?text=${msg}`, "_blank");
+  });
+});
+
+// CART ICON CLICK
+document.querySelector(".cart").addEventListener("click", () => {
+  if (cart.length === 0) {
+    alert("Cart is empty 🛒");
+    return;
+  }
+
+  let message = "🛍️ Cart Items:%0A";
+  cart.forEach((item, i) => {
+    message += `${i+1}. ${item.name} - ${item.price}%0A`;
+  });
+
+  window.open(`https://wa.me/7878494231?text=${message}`, "_blank");
+});
+</script>
+<a href="https://wa.me/7878494231" target="_blank" class="whatsapp-btn">
+  💬
+</a>
+<!-- PRODUCT MODAL -->
+<div class="modal fade" id="productModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalTitle"></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img id="modalImg" src="" class="img-fluid mb-3">
+
+        <p><strong>Price:</strong> <span id="modalPrice"></span></p>
+
+        <label><strong>Select Size:</strong></label>
+        <select id="modalSize" class="form-control mb-3">
+          <option value="">Select Size</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+          <option>XXL</option>
+        </select>
+
+        <button class="btn btn-dark w-100 mb-2" id="modalAddCart">Add to Cart</button>
+        <button class="btn btn-success w-100" id="modalBuyNow">Buy Now</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script>
+let selectedProduct = {};
+
+document.querySelectorAll(".product, .doc, .sr").forEach(card => {
+  card.querySelector("img").addEventListener("click", () => {
+
+    let name = card.querySelector("h3").innerText;
+    let price = card.querySelector("p").innerText;
+    let img = card.querySelector("img").src;
+
+    selectedProduct = { name, price };
+
+    document.getElementById("modalTitle").innerText = name;
+    document.getElementById("modalPrice").innerText = price;
+    document.getElementById("modalImg").src = img;
+    document.getElementById("modalSize").value = "";
+
+    new bootstrap.Modal(document.getElementById("productModal")).show();
+  });
+});
+
+// ADD TO CART
+document.getElementById("modalAddCart").addEventListener("click", () => {
+  let size = document.getElementById("modalSize").value;
+
+  if (!size) {
+    alert("Please select size");
+    return;
+  }
+
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  cart.push({ ...selectedProduct, size });
+  localStorage.setItem("cart", JSON.stringify(cart));
+
+  alert("✅ Added to Cart");
+});
+
+// BUY NOW → WhatsApp
+document.getElementById("modalBuyNow").addEventListener("click", () => {
+  let size = document.getElementById("modalSize").value;
+
+  if (!size) {
+    alert("Please select size");
+    return;
+  }
+
+  let msg = `Hello Clasika Fashion 👋%0A
+Product: ${selectedProduct.name}%0A
+Price: ${selectedProduct.price}%0A
+Size: ${size}`;
+
+  window.open(`https://wa.me/7878494231?text=${msg}`, "_blank");
+});
+</script>
+<!-- CHECKOUT MODAL -->
+<div class="modal fade" id="checkoutModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Delivery Address</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <input type="text" id="cName" class="form-control mb-2" placeholder="Full Name">
+        <input type="tel" id="cMobile" class="form-control mb-2" placeholder="Mobile Number">
+        <input type="text" id="cAddress" class="form-control mb-2" placeholder="Full Address">
+        <input type="text" id="cCity" class="form-control mb-2" placeholder="City">
+        <input type="text" id="cPincode" class="form-control mb-3" placeholder="Pincode">
+
+        <button class="btn btn-success w-100" id="payNowBtn">
+          Proceed to Payment
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script>
+document.getElementById("modalBuyNow").addEventListener("click", () => {
+  let size = document.getElementById("modalSize").value;
+
+  if (!size) {
+    alert("Please select size");
+    return;
+  }
+
+  selectedProduct.size = size;
+
+  // product modal close
+  bootstrap.Modal.getInstance(
+    document.getElementById("productModal")
+  ).hide();
+
+  // checkout modal open
+  new bootstrap.Modal(
+    document.getElementById("checkoutModal")
+  ).show();
+});
+</script>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+document.getElementById("payNowBtn").addEventListener("click", () => {
+
+  let name = cName.value;
+  let mobile = cMobile.value;
+  let address = cAddress.value;
+  let city = cCity.value;
+  let pincode = cPincode.value;
+
+  if (!name || !mobile || !address || !city || !pincode) {
+    alert("Please fill complete address");
+    return;
+  }
+
+  let amount = parseInt(selectedProduct.price.replace("₹","")) * 100;
+
+  let options = {
+    key: "RAZORPAY_KEY_ID_HERE", // <-- apna key yaha daalo
+    amount: amount,
+    currency: "INR",
+    name: "Clasika Fashion",
+    description: selectedProduct.name,
+    image: "https://dcassetcdn.com/design_img/3645599/177176/177176_20556168_3645599_2bcc6e65_image.jpg",
+    handler: function (response) {
+
+      alert("Payment Successful ✅");
+
+      let msg = `🛍️ New Order Received%0A
+Product: ${selectedProduct.name}%0A
+Price: ${selectedProduct.price}%0A
+Size: ${selectedProduct.size}%0A
+%0A👤 Customer Details%0A
+Name: ${name}%0A
+Mobile: ${mobile}%0A
+Address: ${address}, ${city} - ${pincode}%0A
+Payment ID: ${response.razorpay_payment_id}`;
+
+      window.open(`https://wa.me/7878494231?text=${msg}`, "_blank");
+    },
+    prefill: {
+      name: name,
+      contact: mobile
+    },
+    theme: {
+      color: "#800000"
+    }
+  };
+
+  let rzp = new Razorpay(options);
+  rzp.open();
+});
+</script>
+
+
+ 
+
+  </div>
+</body>
+</html>
